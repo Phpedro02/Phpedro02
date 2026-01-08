@@ -52,9 +52,9 @@ Tenho experiência tanto em **suporte técnico e eletrônica**, quanto em **dese
 
 ## 📈 Minhas Estatísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Phpedro02&show_icons=true&theme=dark)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Phpedro02&show_icons=true&theme=dark)](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Phpedro02&show_icons=true&theme=dark)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Phpedro02&layout=compact&theme=dark)
+![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Phpedro02&layout=compact&theme=dark)
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Phpedro02\&theme=github-dark)
 
